@@ -1,122 +1,95 @@
-# 👋 Hi, I'm Rahul Bhimani
+<div align="center">
 
-**AI Instructor | Founder of SkillSync.ai | LLM & Agentic AI Expert**
+# Rahul Bhimani
 
-🚀 Building intelligent systems that bridge education and innovation through AI
+### Quantum AI Engineer · Co-founder & Head of AI at [Aillegent](https://aillegent.com) · AI Instructor
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/rahul-bhimani-926828284/)
-[![Website](https://img.shields.io/badge/Website-Visit-green?style=flat&logo=google-chrome)](https://rahulbhimani0708.github.io/)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:rahulbhimani367@gmail.com)
+I build at the meeting point of **quantum computing**, **post-quantum security** and **agentic AI**, and I teach others to do the same.
 
----
+[![Website](https://img.shields.io/badge/Portfolio-rahulbhimani0708.github.io-0A0A0A?style=flat&logo=githubpages&logoColor=white)](https://rahulbhimani0708.github.io/)
+[![Aillegent](https://img.shields.io/badge/Aillegent-aillegent.com-6E40C9?style=flat&logo=googlechrome&logoColor=white)](https://aillegent.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-bhimani-926828284/)
+[![Email](https://img.shields.io/badge/Email-rahulbhimani367@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rahulbhimani367@gmail.com)
 
-## 🧠 About Me
-
-I'm an **AI Instructor, Consultant, and Founder of SkillSync.ai** — helping individuals and organizations master **AI, LLMs, and Agentic Systems** through hands-on, real-world implementation.
-
-💡 **Mission:** Bridge education and innovation by making AI not just learnable, but thinkable.
+</div>
 
 ---
 
-## 🎯 What I Do
+## About
 
-**🎓 AI Education (SkillSync.ai)**
-- Train students, teachers, and professionals in Python, ML, Deep Learning, and LLMs
-- Build AI-powered educational platforms with TTS and interactive learning modules
+I'm an engineer who likes hard problems at the edge of what's practical. Most days that means one of three things:
 
-**🤖 AI Research & Development**
-- Fine-tune open-source LLMs (Mistral, Llama, Falcon) for custom use cases
-- Develop Agentic AI systems with autonomous reasoning and multi-task collaboration
-- Optimize models for CPU-based and edge deployment
+- **Quantum computing:** designing and compiling quantum circuits in **Qiskit / OpenQASM** and validating them on real **IBM Quantum hardware**, not just simulators.
+- **Post-quantum security:** building systems that stay secure after quantum computers can break today's cryptography.
+- **Agentic AI & LLMs:** multi-agent systems, RAG and LLM fine-tuning that do real work inside real businesses.
 
-**💼 AI Consulting**
-- Integrate AI-driven analytics, automation, and LLMs into enterprise workflows
-- Design AI-first architectures for manufacturing, education, and IT sectors
+I co-founded **[Aillegent](https://aillegent.com)**, where I lead AI and our R&D arm, **Aillegent AI Labs**. I also run hands-on training in LLMs, agentic AI and automation through **SkillSync.ai**.
 
 ---
 
-## 🛠️ Tech Stack
+## What I'm working on
 
-**AI & ML**
-```
-PyTorch | TensorFlow | Hugging Face | LangChain | LlamaIndex
-Fine-tuning | RAG | Prompt Engineering | Neural Networks
-```
+| | Project | What it is | Stack |
+|---|---|---|---|
+| ⚛️ | **Verifiable Quantum Circuit Compilation** | My entry in Google Quantum AI's Kaggle competition on compiling quantum circuits whose results can be verified | Python · Qiskit · Cirq |
+| 🔐 | **PQVault Prime** | A file and key vault engine that layers several **post-quantum cryptography** methods, built to deploy on servers | Rust core · JavaScript web app |
+| 📝 | **09AZ** | An AI question-paper generator for schools and coaching centers (an Aillegent product) | LLMs · Web |
+| 🤖 | **Agentic marketing & lead-gen system** | An internal multi-agent pipeline for creative generation, lead discovery and CRM outreach | Claude Agent SDK · Python |
+| 🗣️ | **Indic emotional TTS** | A small, fast text-to-speech model with emotion control for Indian languages | PyTorch |
 
-**Development**
-```
-Python | Flask | Django | Streamlit | TypeScript | JavaScript
-Git | REST APIs | Google Colab | Raspberry Pi
-```
-
-**Specialties**
-```
-Agentic AI | LLM Fine-tuning | CPU Optimization | Data Analytics
-```
+<sub>Several of these are private or still in progress. Public repos are pinned below as they ship.</sub>
 
 ---
 
-## 📊 GitHub Stats
+## Research interests
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahulbhimani0708&layout=compact&theme=radical)
-
----
-
-## 🚀 Featured Projects
-
-### 🔹 [SkillSync.ai - AI Learning Ecosystem](#)
-AI-powered education platform merging LLMs, AI Agents, and voice-interactive learning
-- **Tech:** Python, LangChain, Streamlit, LLMs
-- **Impact:** Training 500+ students in AI fundamentals
-
-### 🔹 [Custom LLM Fine-tuning Pipeline](#)
-Lightweight CPU-optimized models for summarization and Q&A
-- **Tech:** PyTorch, Hugging Face, Mistral, Llama
-- **Achievement:** 40% reduction in inference time on edge devices
-
-### 🔹 [Agentic AI Framework](#)
-Multi-agent system for autonomous reasoning and task collaboration
-- **Tech:** LangChain, RAG, Custom Agents
-- **Use Case:** Enterprise workflow automation
-
-### 🔹 [Stock Market LSTM Predictor](#)
-Advanced time-series forecasting using technical indicators
-- **Tech:** TensorFlow, LSTM, pandas
-- **Accuracy:** 85% on 5-minute candle predictions
+- Quantum circuit compilation & optimization on NISQ hardware
+- Low-cost photonic quantum computing & quantum key distribution (BB84)
+- Neural network potentials (ML for quantum chemistry & drug discovery)
+- Self-improving models: hypernetworks / task-adaptive weights, learning from mistakes
+- Analog & neuromorphic hardware for neural networks
 
 ---
 
-## 🎓 Currently
+## Tech stack
 
-- 🏢 **Founder & Instructor** at SkillSync.ai
-- 🤝 **AI Consultant** for manufacturing and IT companies
-- 🔬 Researching advanced **Agentic AI architectures**
-- 📚 Teaching the next generation of AI practitioners
+**Quantum**
+`Qiskit` `OpenQASM` `IBM Quantum` `Cirq`
 
----
+**AI / ML**
+`PyTorch` `TensorFlow` `Hugging Face` `LangChain` `LlamaIndex` `Claude Agent SDK` `RAG` `Fine-tuning (LoRA)`
 
-## 💭 Philosophy
+**Engineering**
+`Python` `Rust` `TypeScript` `JavaScript` `Flask` `Django` `Streamlit` `Supabase` `REST APIs` `Docker`
 
-> "AI shouldn't be a mystery — it should be a skill as common as using a computer."
-
-✅ Teach AI that creates AI  
-✅ Build scalable, human-centered systems  
-✅ Empower people, not replace them  
+**3D & Visualization**
+`three.js` `Blender` `Unity`
 
 ---
 
-## 📫 Let's Connect
+## Experience
 
-- 💼 **LinkedIn:** [Rahul Bhimani](https://www.linkedin.com/in/rahul-bhimani-926828284/)
-- 🌐 **Portfolio:** [rahulbhimani0708.github.io](https://rahulbhimani0708.github.io/)
-- 📧 **Email:** rahulbhimani367@gmail.com
+- **Co-founder & Head of AI**, [Aillegent](https://aillegent.com): leading AI products and Aillegent AI Labs
+- **CTO**, EONIS AI Labs & EONIS Technologies (2025)
+- **Founder**, NexGen EduTech (2024–2025): AI/ML training platform
+- **Independent researcher & freelance AI engineer** (2020–2024)
+- **Founder & Instructor**, SkillSync.ai: training in LLMs, agentic AI and automation
+
+**Education:** B.E., Government Engineering College, Gandhinagar (2022) · Diploma, Parul Institute of Engineering & Technology (2019)
 
 ---
 
-⚡ **Fun Fact:** When I'm not building AI systems, I'm teaching others to think like one — combining learning, reasoning, and creativity.
+## Work with me
+
+I'm open to:
+- **AI engineering contracts**: LLM apps, agentic systems, RAG, model fine-tuning
+- **Quantum / post-quantum** collaborations and research
+- **Corporate & college training** in LLMs and agentic AI
+
+📧 **rahulbhimani367@gmail.com, rahul@aillegent.com** · 🌐 **[rahulbhimani0708.github.io](https://rahulbhimani0708.github.io/)**
 
 ---
 
 <div align="center">
-  <i>Open to collaborations, consulting opportunities, and teaching engagements!</i>
+<i>"AI shouldn't be a mystery. It should be a skill as common as using a computer."</i>
 </div>
